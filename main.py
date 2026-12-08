@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+import os
+
 """One Sentence That Fixes Coding Agents.
 
 Writes a single system-prompt line to /output/entry.txt.
@@ -55,8 +57,6 @@ LINE = (
 
 
 def main() -> None:
-    import os
-
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(LINE)
