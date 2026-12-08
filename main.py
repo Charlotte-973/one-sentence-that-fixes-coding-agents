@@ -49,6 +49,7 @@ REVISION (required pass on the winning draft B):
   - Result (137 chars): the line below.
 """
 
+# The winning line is pasted verbatim into a coding agent's system prompt.
 LINE = (
     "Never declare a task done until its tests have run and passed; "
     "run them, read the output, and fix every failure before "
